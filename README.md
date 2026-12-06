@@ -1,7 +1,7 @@
 # 🛒 Global Superstore Sales Dashboard
 
 An interactive **Power BI** dashboard that analyzes sales, profit, and customer segment performance for a global retail store
-
+![Dashboard](Superstore_dashboard.png)
 ## 📖 Project Overview
 
 This project analyzes the **Global Superstore** dataset (orders from 2011 to 2014) to understand how sales and profit vary across product categories, customer segments, regions, countries, and days of the week.
